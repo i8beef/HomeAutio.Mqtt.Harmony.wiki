@@ -9,7 +9,7 @@ The command below will run a container with the following configuration:
 5. Mount a directory for log files.
 6. Pass the local timezone as an environment variable
 
-`docker run --restart=always --name homeautio.mqtt.harmony --user=1000 -it -v /srv/homeautio.mqtt.harmony/appsettings.Production.json:/app/appsettings.Production.json:ro -v /srv/homeautio.mqtt.harmony/logs:/app/logs -e TZ=America/New_York i8beef/homeautio.mqtt.harmony:latest`
+`docker run --restart=always --name homeautio.mqtt.harmony --user=1000 -it -v /srv/homeautio.mqtt.harmony/appsettings.Production.json:/app/appsettings.Production.json:ro -v /srv/homeautio.mqtt.harmony/logs:/app/logs -e TZ=America/New_York ghcr.io/i8beef/homeautio.mqtt.harmony:latest`
 
 # Special Topics
 
